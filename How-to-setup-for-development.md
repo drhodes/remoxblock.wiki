@@ -32,5 +32,6 @@ $ cd remoxblock
 $ make deploy-local-docker                                                                                                                                                
 ```                                                                                                                                                                       
 
+That will pip install the xblock into the correct virtual-env on both the lms and studio containers and then restart their servers.
 
 
