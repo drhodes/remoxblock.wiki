@@ -6,3 +6,16 @@ For motivation, students will generate their answers from inside their Jupyter n
 
 ***
 
+So there are essentially three steps involved with the student workflow for this particular lab.
+
+1) define the variable `q1`
+2) define the variable `q2`
+3) RUN the "Special Grading Cell" to dump the variables `q1` and `q2` out to an answer file in the directory of the notebook.  
+
+If the filename of the notebook is `Lab1.ipynb`, then the name of the answer file will be `Lab1.json`.
+
+(note: there may be a better approach to programing step 3) that doesn't require user intervention to create the grade file!)
+
+----
+
+How does 
