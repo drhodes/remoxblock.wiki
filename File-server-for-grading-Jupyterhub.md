@@ -34,4 +34,9 @@ Generating that answer file is done entirely from the jupyter notebook.
 
 ![image](https://user-images.githubusercontent.com/84929/149573567-3f063268-dbab-4672-869a-681d451042ad.png)
 
-The fileserver sits between the jupyterhub user pods and the remoxblock.  Fileserver takes a POST request (maybe it should be a GET request?) with POST data userid and answerpath.  Answerpath is 
+The fileserver sits between the jupyterhub user persistent volumes and the remoxblock on the edx backend.  Fileserver takes a POST request  with data: `(userid, answerpath)`.  
+
+- `userid`: an edx anonymized user id, [(how it is generated)](https://github.com/drhodes/remoxblock/blob/main/remoxblock/remoxblock/util.py)
+- `answerpath`: Full absolute path to `$answerfile.json`
+
+kubernetes may need the full anonymized userid. If so, no problem! That can be included as part of the POST request or whatever else is needed.
