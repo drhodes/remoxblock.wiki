@@ -16,10 +16,19 @@ So there are essentially three steps involved with the student workflow for this
 
 # Naming convention
 
-If the filename of the notebook is `Lab1.ipynb`, then the name of the answer file will be `Lab1.json`.
+If the filename of the notebook is `Lab1.ipynb`, then the name of the answer file will be `Lab1.json`.  The answer file is created by dump json out to a file, [like so](https://github.com/drhodes/jupyter-answer-magic/blob/91f5a57182005cf36a83a931a16361f4868ac54c/custom_magic.py#L23):
+
+```python
+    # ...
+    with open(fpath.name, 'w+') as f:
+        json.dump(stored_lab_answers, f)
+        print(f'>> variable {varname} is ready to grade')
+    # ...
+```
+
 
 
 
 ----
 
-How does 
+
