@@ -12,11 +12,13 @@ So there are essentially three steps involved with the student workflow for this
 2) define the variable `q2`
 3) RUN the "Special Grading Cell" to dump the variables `q1` and `q2` out to an answer file in the directory of the notebook.  
 
+(note: there may be a better approach to programing step 3) that doesn't require user intervention to create the grade file!)
+
 # Naming convention
 
 If the filename of the notebook is `Lab1.ipynb`, then the name of the answer file will be `Lab1.json`.
 
-(note: there may be a better approach to programing step 3) that doesn't require user intervention to create the grade file!)
+
 
 ----
 
