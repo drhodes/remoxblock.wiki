@@ -6,7 +6,9 @@ For motivation, the following example jupyter notebook is used to help demonstra
 
 ***
 
-So there are essentially three steps involved with the student workflow for this particular lab.
+# Student Workflow
+
+There are essentially three steps involved with the student workflow for this particular lab.
 
 1) define the variable `q1`
 2) define the variable `q2`
