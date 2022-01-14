@@ -1,4 +1,4 @@
-For motivation, students will generate their answers from inside their Jupyter notebooks
+For motivation, the following example jupyter notebook is used to help demonstrate user workflow,
 
 ***
 
