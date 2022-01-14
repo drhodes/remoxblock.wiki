@@ -16,7 +16,7 @@ So there are essentially three steps involved with the student workflow for this
 
 # Creating the answer file
 
-If the filename of the notebook is `Lab1.ipynb`, then the name of the answer file will be `Lab1.json`. The answer file is created by dump json out to a file, [like so](https://github.com/drhodes/jupyter-answer-magic/blob/91f5a57182005cf36a83a931a16361f4868ac54c/custom_magic.py#L23):
+The answer file is exactly that, a file that has student answers. This file is transferred back to edx for grading. If the filename of the notebook is `Lab1.ipynb`, then the name of the answer file will be `Lab1.json`. The answer file is created by dumping json out to a file, [like so](https://github.com/drhodes/jupyter-answer-magic/blob/91f5a57182005cf36a83a931a16361f4868ac54c/custom_magic.py#L23):
 
 ```python
     # ...
@@ -26,7 +26,7 @@ If the filename of the notebook is `Lab1.ipynb`, then the name of the answer fil
     # ...
 ```
 
-Generating that answer file is done entirely from the jupyter notebook.
+Generating that answer file is done entirely from the jupyter notebook. 
 
 ----
 
