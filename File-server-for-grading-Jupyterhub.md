@@ -32,4 +32,5 @@ Generating that answer file is done entirely from the jupyter notebook.
 
 ----
 
+![image](https://user-images.githubusercontent.com/84929/149573567-3f063268-dbab-4672-869a-681d451042ad.png)
 
